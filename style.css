@@ -4,8 +4,8 @@
   --card:#12171bf0;
   --muted:#9aa4ad;
   --text:#eef2f6;
-  --accent:#0A7A36;   /* Vert logo */
-  --accent-2:#1fbf5b; /* Vert clair */
+  --accent:#fff213;   /* Vert logo */
+  --accent-2:#fff213; /* Vert clair */
   --ring:rgba(31,191,91,.25);
   --border:rgba(255,255,255,.08);
   --shadow:0 10px 30px rgba(0,0,0,.35);
@@ -88,7 +88,7 @@ body{
     transition: all 0.2s ease;
 }
 .about-button:hover {
-    background: rgb(255, 255, 255);
+    background: rgb(255, 247, 0);
     color: #019c3f;
     transform: translateX(-50%) scale(1.05);
 }

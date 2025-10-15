@@ -4,12 +4,12 @@ if (YEAR_EL) YEAR_EL.textContent = new Date().getFullYear();
 
 // --- Configuration des heures d'ouverture ---
 const OPENING_HOURS = {
-  1: { start: '08:00', end: '18:00' }, // Lundi
-  2: { start: '08:00', end: '18:00' }, // Mardi
-  3: { start: '08:00', end: '18:00' }, // Mercredi
-  4: { start: '08:00', end: '18:00' }, // Jeudi
-  5: { start: '08:00', end: '18:00' }, // Vendredi
-  6: { start: '09:00', end: '14:00' }, // Samedi
+  1: { start: '08:00', end: '19:00' }, // Lundi
+  2: { start: '08:00', end: '19:00' }, // Mardi
+  3: { start: '08:00', end: '19:00' }, // Mercredi
+  4: { start: '08:00', end: '19:00' }, // Jeudi
+  5: { start: '08:00', end: '19:00' }, // Vendredi
+  6: { start: '09:00', end: '17:00' }, // Samedi
   0: null                                 // Dimanche
 };
 
